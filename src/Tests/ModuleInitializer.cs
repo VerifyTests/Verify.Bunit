@@ -11,6 +11,8 @@
     [ModuleInitializer]
     public static void InitializeOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
+
         #region scrubbers
 
         // remove some noise from the html snapshot
